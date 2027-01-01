@@ -3,7 +3,7 @@ module github.com/smartcard-go/piv-tray
 go 1.27.5
 
 require (
-	github.com/egoist/mygo v1.0.0-beta.14
+	github.com/egoist/mygo v1.0.0-beta.19
 	github.com/smartcard-go/clikit v0.1.2
 	github.com/smartcard-go/pcsc v0.1.0
 	github.com/smartcard-go/piv v0.1.0
@@ -29,7 +29,6 @@ require (
 	github.com/subosito/gotenv v1.6.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
 	golang.org/x/image v0.46.0 // indirect
-	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
 )
